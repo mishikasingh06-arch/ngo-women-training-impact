@@ -1,5 +1,7 @@
 # NGO Women's Training & Financial Impact Analysis (She Can Foundation)
 
+[Live Interactive Dashboard](https://ngo-women-training-impact.streamlit.app/)
+
 ## Overview
 
 **She Can Foundation** provides free vocational skill and financial literacy training programs across underserved communities. However, counting workshop attendance does not prove whether participants' household finances actually improve later. Using **950 beneficiary survey records** (**864 matched after 1 year**) from women trained across **4 Delhi NCR & Ghaziabad NGO centers**, this project evaluates 12-month changes in monthly income, savings, UPI adoption, and informal moneylender debt.
