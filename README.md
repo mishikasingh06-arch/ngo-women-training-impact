@@ -1,4 +1,4 @@
-# NGO Skill & Financial Training Impact Analysis (She Can Foundation)
+# NGO Women's Training & Financial Impact Analysis (She Can Foundation)
 
 ## Overview
 
