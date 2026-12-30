@@ -1,6 +1,6 @@
 # NGO Women's Training & Financial Impact Analysis (She Can Foundation)
 
-[🔗Live Interactive Dashboard](https://ngo-women-training-impact.streamlit.app/)
+🔗[Live Interactive Dashboard](https://ngo-women-training-impact.streamlit.app/)
 
 ## Overview
 
