@@ -2,16 +2,16 @@
 
 ## Overview
 
-Non-profit livelihood programs often rely on workshop attendance counts rather than long-term economic outcomes, making it difficult to verify whether participants sustain financial independence after training ends. Using **950 longitudinal beneficiary records** (with **864 matched 12-month follow-ups**) across **4 Delhi NCR & Ghaziabad centers**, this project evaluates 1-year changes in personal income, monthly savings, digital UPI adoption, and informal debt reliance for **She Can Foundation**.
+Counting how many women attend training workshops does not show whether their household finances actually improve later. Using **950 survey records** (**864 matched after 1 year**) across **4 Delhi NCR & Ghaziabad centers**, this project tracks 12-month changes in monthly income, savings, UPI usage, and local moneylender debt for **She Can Foundation**.
 
 ## Workflow & Tools
 
-- **SQL (`sqlite3`)**: Modeled normalized survey tables (`beneficiaries`, `baseline_day1`, `followup_12m`) inside `ngo_impact.db` via `setup_db.py`, constructing the `vw_longitudinal_impact` view to compute row-level income deltas, savings growth, and banking status transitions.
-- **Python (`pandas`, `scipy`)**: Cleaned baseline and 12-month follow-up survey records, segmented beneficiaries into monthly income brackets (`₹0` to `₹6,000+`), and ran a paired **Wilcoxon Signed-Rank Test** (`p < 0.0001`) confirming statistically significant savings growth.
-- **Streamlit & Plotly (`streamlit`, `plotly`)**: Built and deployed an interactive Monitoring & Evaluation (M&E) web report (`app.py`) with dynamic cohort filters, 100% income tier distribution breakdowns, program track comparisons, and regional banking access audits.
+- **SQL (`sqlite3`)**: Combined three survey tables (`beneficiaries`, `baseline_day1`, `followup_12m`) in `ngo_impact.db` via `setup_db.py` to calculate each woman's 1-year income gain, savings growth, and bank account status.
+- **Python (`pandas`, `scipy`)**: Cleaned the survey data, grouped participants into monthly income brackets (`₹0` to `₹6,000+`), and ran a statistical test (`p < 0.0001`) confirming that the 1-year savings increase is real.
+- **Streamlit & Plotly (`streamlit`, `plotly`)**: Built an interactive web report (`app.py`) with simple filters so leadership can compare results across centers, training programs, and age groups.
 
 ## Key Findings & Recommendations
 
-- Across 864 tracked participants over 12 months, median monthly personal income rose from **₹2,500 to ₹5,200** (**+₹2,700/month**), while median monthly savings grew from **₹0 to ₹1,250** (`p < 0.0001`).
-- **Financial Literacy + Digital** generated the highest monthly income lift (**+₹3,600/month**), outperforming basic classroom-only literacy workshops (**+₹1,700/month**). **Recommendation:** Bundle hands-on UPI and digital payment training into every vocational track rather than running standalone classroom sessions.
-- On-ground bank KYC camps brought **39.5%** of previously unbanked women into formal banking, driving active UPI adoption to **70.5%** and cutting high-interest informal moneylender debt from **52.0% to 31.3%**. **Recommendation:** Run targeted KYC onboarding drives in centers with the remaining **7.6%** unbanked women and standardize 12-month outcome metrics for corporate CSR reporting.
+- After 12 months, typical monthly income rose from **₹2,500 to ₹5,200** (**+₹2,700/month**), and monthly savings grew from **₹0 to ₹1,250**.
+- **Financial Literacy + Digital** brought the highest income jump (**+₹3,600/month**), beating classroom-only finance classes (**+₹1,700/month**). **Recommendation:** Include hands-on UPI and digital skills in every training track.
+- On-ground bank camps helped **39.5%** of unbanked women open their first account, lifting UPI usage to **70.5%** and cutting moneylender debt from **52.0% to 31.3%**. **Recommendation:** Run bank KYC camps for the remaining **7.6%** unbanked women and share these 1-year results in CSR donor reports.
